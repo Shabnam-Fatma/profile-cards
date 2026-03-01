@@ -2,11 +2,18 @@ import Profile from "./components/ProfileCard";
 import "./components/profile.css";
 
 function App() {
+  function clicker() {
+    console.log(1);
+  }
   return (
     <div className="App">
-      <Profile name={"Name: Kaniz Fatma"} age={"Age: 20"} profession={"Profession: Student"}/>
-      <Profile name={"Name: Zinat Fatma"} age={"Age: 17"} profession={"Profession: Student"}/>
-      <Profile name={"Name: Saleha Naaz"} age={"Age: 13"} profession={"Profession: Student"}/>
+      <Profile name="Kaniz Fatma" age={20} profession="Student" key={33}>
+        {/* <button onClick={clicker}>Click Me</button>
+        <button>Click Me</button>
+        <button>Click Me</button> */}
+      </Profile>
+      <Profile name="Zinat Fatma" age={17} profession="Student"/>
+      <Profile name="Saleha Naaz" age={13} profession="Student"/>
     </div>
   );
 }

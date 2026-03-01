@@ -1,11 +1,13 @@
 import React from "react";
 
-const ProfileCard = ({ name, age, profession }) => {
+const ProfileCard = ({ name, age, profession, children }) => {
+  console.log(children)
   return (
     <div className="box">
-      <label>{name}</label>
-      <p>{age}</p>
-      <p>{profession}</p>
+      <label>Name: {name}</label>
+      <p>Age: {age}</p>
+      <p>Profession: {profession}</p>
+      {children}
     </div>
   );
 };
